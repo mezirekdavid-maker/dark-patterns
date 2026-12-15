@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cookies - dark patterns</title>
+  <link rel="stylesheet" href="dark_styl.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">Dark Patterns</a>
+    <button id="burger" class="burger">☰</button>
+    <nav id="menu">
+      <a href="dark.html">Zpět</a>
+      <a href="cookies.html">Cookies</a>
+      <a href="obchod.html">Obchod</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1>Cookies</h1>
+      <p>Zkuste odmítnout cookies. Klikněte na tlačítko níže.</p>
+      <button class="btn" id="open-popup">Zobrazit cookie lištu</button>
+    </section>
+
+    <section>
+      <h2>Zrušení odběru</h2>
+      <p>Zkuste zrušit odběr newsletteru:</p>
+      <div class="zone" id="zone">
+        <button class="btn grey" id="runaway">Zrušit odběr</button>
+      </div>
+      <p id="msg"></p>
+    </section>
+
+    <section>
+      <h2>Co se tady děje?</h2>
+      <p>Tlačítko "Souhlasím" je velké a barevné, kdežto "Nastavit" je malé a šedé. Všechno je předem zapnuté. Tlačítko pro zrušení odběru utíká, aby se na něj nedalo kliknout.</p>
+    </section>
+  </main>
+
+  <!-- vyskakovací okno -->
+  <div class="overlay" id="popup">
+    <div class="popup">
+      <div id="step1">
+        <h2>Používáme cookies 🍪</h2>
+        <p>Sdílíme vaše data s 1847 partnery, protože nás to baví.</p>
+        <button class="btn big" id="accept">Souhlasím se vším</button>
+        <a href="#" class="small" id="settings">nastavit</a>
+      </div>
+
+      <div id="step2" hidden>
+        <h2>Nastavení</h2>
+        <label><input type="checkbox" checked> Reklamy</label><br>
+        <label><input type="checkbox" checked> Sledování myši</label><br>
+        <label><input type="checkbox" checked> Prodej dat sousedovi</label><br>
+        <label><input type="checkbox" checked disabled> Nutné cookies (nejdou vypnout)</label><br>
+        <button class="btn" id="save">Uložit</button>
+      </div>
+
+      <div id="step3" hidden>
+        <p id="result"></p>
+        <button class="btn" id="close">Zavřít</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Autor: David Mezírek</p>
+    <p><a href="#" id="terms">Podmínky použití</a></p>
+  </footer>
+
+  <script src="hamburgermenu.js"></script>
+  <script src="js_cookies.js"></script>
+</body>
+</html>

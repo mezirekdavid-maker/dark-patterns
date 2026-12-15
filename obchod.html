@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Obchod - dark patterns</title>
+  <link rel="stylesheet" href="dark_styl.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">Dark Patterns</a>
+    <button id="burger" class="burger">☰</button>
+    <nav id="menu">
+      <a href="dark.html">Zpět</a>
+      <a href="cookies.html">Cookies</a>
+      <a href="obchod.html">Obchod</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1>Obchod</h1>
+      <p class="red">⏰ Akce končí za: <strong id="timer">10:00</strong></p>
+
+      <div class="product">
+        <h2>🧦 Ponožka Premium</h2>
+        <p><s>1999 Kč</s> <strong class="price">199 Kč</strong></p>
+        <p class="red">Zbývají poslední <span id="stock">2</span> kusy!</p>
+        <button class="btn big" id="add">Přidat do košíku</button>
+      </div>
+
+      <div id="cart" class="cart" hidden>
+        <h2>Košík</h2>
+        <ul id="lines"></ul>
+        <p>Celkem: <strong id="total">199 Kč</strong></p>
+        <button class="btn" id="pay">Zaplatit</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Co se tady děje?</h2>
+      <p>Odpočet se po nule vrátí na začátek a "poslední kusy" se pořád doplňují. V košíku se postupně objevují poplatky, o kterých jste nevěděli. Po kliknutí na zaplatit vyskočí okno s textem, který vás má zahanbit.</p>
+    </section>
+  </main>
+
+  <!-- okno s "výhodnou" nabídkou -->
+  <div class="overlay" id="popup">
+    <div class="popup">
+      <h2>Počkejte! 🎁</h2>
+      <p>Získejte slevu 10 % na další nákup.</p>
+      <button class="btn big" id="yes">Ano, chci ušetřit jako chytrý člověk</button>
+      <a href="#" class="small" id="no">Ne, chci zůstat chudý a bez slevy</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>Autor: David Mezírek</p>
+    <p><a href="#" id="terms">Podmínky použití</a></p>
+  </footer>
+
+  <script src="hamburgermenu.js"></script>
+  <script src="js_obchod.js"></script>
+</body>
+</html>
